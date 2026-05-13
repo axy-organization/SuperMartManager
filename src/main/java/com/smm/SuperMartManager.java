@@ -1,4 +1,8 @@
-package seedu.duke;
+package com.smm;
+
+import com.smm.model.Model;
+import com.smm.storage.Storage;
+import com.smm.ui.Ui;
 
 import java.util.Scanner;
 
@@ -7,13 +11,15 @@ public class SuperMartManager {
      * Main entry-point for the java.duke.Duke application.
      */
     public static void main(String[] args) {
-        String logo = "   _____ __  _____  ___\n" +
-                "  / ___//  |/  /  |/  /\n" +
-                "  \\__ \\/ /|_/ / /|_/ / \n" +
-                " ___/ / /  / / /  / /  \n" +
-                "/____/_/  /_/_/  /_/   \n" +
-                "                       ";
-        System.out.println("Hello!! \n" + logo);
-        System.out.println("Welcome to SuperMartManager!");
+        Ui ui = new Ui();
+        Model smmModel = new Model();
+        Storage storage = new Storage();
+        ui.showWelcomeScreen();
+
+
+    }
+
+    private static void runSuperMartManager() {
+
     }
 }
